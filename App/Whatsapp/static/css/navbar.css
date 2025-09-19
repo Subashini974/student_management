@@ -1,0 +1,28 @@
+/* ===== Custom Navbar Styling ===== */
+.navbar {
+  transition: all 0.3s ease;
+}
+
+/* Scroll shadow & color effect */
+.navbar.scrolled {
+  background-color: #0d6efd !important;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.nav-link {
+  font-weight: 500;
+  padding: 0.7rem 1rem;
+}
+
+.nav-link:hover,
+.dropdown-item:hover {
+  color: #ffc107 !important;
+}
+
+.dropdown-menu {
+  border-radius: 0.5rem;
+}
+
+.btn-warning {
+  border-radius: 20px;
+}
